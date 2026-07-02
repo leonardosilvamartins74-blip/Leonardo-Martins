@@ -1,0 +1,72 @@
+body{
+
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+    margin:0;
+    padding:30px;
+
+}
+
+.card{
+
+    background:rgb(245, 245, 245);
+    max-width:700px;
+    margin:auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgb(109, 101, 101);
+
+}
+
+button,
+.botao{
+
+    display:inline-block;
+    text-decoration:none;
+    background:#294c64;
+    color:white;
+    padding:10px 20px;
+    margin:10px 5px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+button:hover,
+.botao:hover{
+
+    background:#072a42;
+
+}
+
+.mural{
+
+    margin-top:20px;
+    border:2px solid #ccc;
+    padding:15px;
+    min-height:150px;
+
+}
+
+.postagem{
+
+    background:#eeeeee;
+    margin:10px 0;
+    padding:10px;
+    border-radius:5px;
+
+}
+
+.destaque{
+
+    background:rgb(85, 223, 43);
+    border:2px solid rgb(85, 223, 73);
+
+}
+
+.muralDestacado{
+
+    background:#fff8c6;
+
+}
